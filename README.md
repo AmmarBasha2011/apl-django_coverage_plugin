@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة django_coverage_plugin للغة APL
 
 مكتبة django_coverage_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_coverage_plugin`.
